@@ -16,7 +16,7 @@ Todos os dados ficam **persistidos em banco de dados** (nada fixo no JavaScript)
 > Preencham com os dados reais da equipe antes da entrega.
 
 ## Tecnologias
-
+test
 | Camada | Tecnologia |
 |---|---|
 | Backend | **Flask** (Python) — blueprint de rotas, camada de modelo separada |
